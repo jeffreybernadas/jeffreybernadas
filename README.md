@@ -1,5 +1,5 @@
 <h1 align="center">Hi! I'm Jeffrey Bernadas</h1>
-<h3 align="center">I'm a Software Engineer based in the Philippines.</h3>
+<h3 align="center">I'm a Full Stack Developer based in the Philippines.</h3>
 <p align="justify">Full Stack Developer with 4+ years building and optimizing enterprise banking applications for both traditional and digital banks, using TypeScript, React, NestJS, Java, Spring Boot and PostgreSQL. Experienced in building and maintaining microservices, type-safe REST APIs, and secure, event-driven back-end systems.</p>
 
 <h3 align="center">Get to know me:</h3>
